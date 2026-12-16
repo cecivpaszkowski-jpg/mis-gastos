@@ -1,7 +1,7 @@
 // Mis gastos: guarda la app en el celular para que abra sin internet.
 // Al publicar una versión nueva, cambiá el número de VERSION.
-const VERSION = 'mis-gastos-v1';
-const APP = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/maskable-512.png', './icons/apple-touch-icon.png', './icons/favicon.png'];
+const VERSION = 'mis-gastos-v4';
+const APP = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './maskable-512.png', './apple-touch-icon.png', './favicon.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(APP)).then(() => self.skipWaiting()));
